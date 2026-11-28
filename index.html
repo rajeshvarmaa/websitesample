@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Doctor, MBBS, MD – General Physician & Internal Medicine Specialist practicing in Banjara Hills, Hyderabad, Telangana." />
+  <title>Doctor, MBBS, MD | General Physician &amp; Internal Medicine, Hyderabad</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration for Design Tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pageBg: '#F0F7FF',
+            medBlue: {
+              DEFAULT: '#1D63DC',
+              dark: '#164EB0',
+              soft: '#EBF4FF',
+              border: '#D6E6FC',
+            },
+            medTeal: {
+              DEFAULT: '#0D9488',
+              dark: '#0F766E',
+              soft: '#E6F7F5',
+            },
+            ink: {
+              heading: '#0F172A',
+              body: '#475569',
+              muted: '#64748B',
+            },
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            card: '0 4px 20px rgba(29, 99, 220, 0.06)',
+            cardHover: '0 12px 28px rgba(29, 99, 220, 0.11)',
+            floating: '0 10px 30px rgba(15, 23, 42, 0.09)',
+            nav: '0 2px 14px rgba(15, 23, 42, 0.04)',
+          },
+          borderRadius: {
+            card: '16px',
+            frame: '20px',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body id="top" class="bg-pageBg font-sans text-ink-body antialiased selection:bg-medBlue/15 selection:text-medBlue overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-nav transition-shadow duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <!-- Brand Logo & Doctor Name -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-medBlue rounded-xl p-1 -ml-1">
+          <!-- Minimalist Healthcare Cross & Stethoscope Loop SVG Logo -->
+          <div class="w-10 h-10 rounded-xl bg-medBlue-soft border border-medBlue-border flex items-center justify-center text-medBlue transition-transform duration-300 group-hover:scale-105">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 4v16" />
+              <path d="M4 12h16" />
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke-opacity="0.35" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-heading font-bold text-ink-heading text-base sm:text-lg tracking-tight group-hover:text-medBlue transition-colors">
+              Doctor
+            </span>
+            <span class="block text-xs font-medium text-ink-muted">
+              Hyderabad Medical Practice
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-2" aria-label="Primary Navigation">
+          <a href="#about" data-nav-link="about" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-ink-body hover:text-medBlue hover:bg-medBlue-soft/70 transition-all duration-200">
+            About
+          </a>
+          <a href="#services" data-nav-link="services" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-ink-body hover:text-medBlue hover:bg-medBlue-soft/70 transition-all duration-200">
+            Services
+          </a>
+          <a href="#credentials" data-nav-link="credentials" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-ink-body hover:text-medBlue hover:bg-medBlue-soft/70 transition-all duration-200">
+            Credentials
+          </a>
+          <a href="#contact" data-nav-link="contact" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-ink-body hover:text-medBlue hover:bg-medBlue-soft/70 transition-all duration-200">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-ink-heading hover:text-medBlue hover:bg-medBlue-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-medBlue transition-colors"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <svg id="icon-hamburger" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE NAVIGATION DRAWER ==================== -->
+  <div id="mobile-drawer-overlay" class="fixed inset-0 z-40 bg-slate-900/35 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" aria-hidden="true"></div>
+  <aside
+    id="mobile-drawer"
+    class="fixed top-16 right-0 bottom-0 z-50 w-72 max-w-[85vw] bg-white border-l border-slate-200 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out md:hidden flex flex-col justify-between p-6"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-wider text-ink-muted mb-3 px-3">Navigation</p>
+      <nav class="flex flex-col gap-1.5">
+        <a href="#about" data-mobile-link="about" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-ink-heading hover:bg-medBlue-soft hover:text-medBlue transition-colors">
+          <span>About</span>
+          <svg class="w-4 h-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+        </a>
+        <a href="#services" data-mobile-link="services" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-ink-heading hover:bg-medBlue-soft hover:text-medBlue transition-colors">
+          <span>Services</span>
+          <svg class="w-4 h-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+        </a>
+        <a href="#credentials" data-mobile-link="credentials" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-ink-heading hover:bg-medBlue-soft hover:text-medBlue transition-colors">
+          <span>Credentials</span>
+          <svg class="w-4 h-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+        </a>
+        <a href="#contact" data-mobile-link="contact" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-ink-heading hover:bg-medBlue-soft hover:text-medBlue transition-colors">
+          <span>Contact</span>
+          <svg class="w-4 h-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Quick Clinic Reference in Mobile Drawer -->
+    <div class="pt-5 border-t border-slate-100 space-y-3">
+      <div class="bg-pageBg rounded-xl p-3.5 text-xs text-ink-body space-y-1">
+        <p class="font-heading font-semibold text-ink-heading">Doctor's Clinic</p>
+        <p>Road No. 12, Banjara Hills, Hyderabad</p>
+        <p class="text-medBlue font-medium">Mon–Sat &bull; 9:30 AM – 8:30 PM</p>
+      </div>
+      <a href="tel:+914023354820" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-medTeal hover:bg-medTeal-dark text-white text-sm font-semibold transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+        <span>Call Clinic</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="relative pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Hero Left Column: Identity & Actions -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Soft-Blue Location & Specialty Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-medBlue-border shadow-xs">
+              <span class="w-2 h-2 rounded-full bg-medTeal"></span>
+              <span class="text-xs sm:text-sm font-medium text-medBlue tracking-wide">
+                General &amp; Internal Medicine &bull; Hyderabad
+              </span>
+            </div>
+
+            <!-- Doctor Title & Credentials -->
+            <div class="space-y-2.5">
+              <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-[2.95rem] text-ink-heading leading-[1.15] tracking-tight">
+                Doctor
+              </h1>
+              <p class="font-heading font-semibold text-lg sm:text-xl text-medBlue">
+                MBBS, MD &ndash; General Physician &amp; Internal Medicine
+              </p>
+            </div>
+
+            <!-- 2-Line Compassionate Tagline -->
+            <p class="text-base sm:text-lg text-ink-body leading-relaxed max-w-xl">
+              Providing compassionate, evidence-based medical care and long-term preventive health guidance for individuals and families in Hyderabad. Committed to clear diagnosis, unhurried consultations, and trusted clinical care.
+            </p>
+
+            <!-- Action Buttons (Strict Informational CTAs: Contact Clinic + View Services) -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-medTeal hover:bg-medTeal-dark text-white font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-medTeal"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Contact Clinic</span>
+              </a>
+
+              <a
+                href="#services"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white hover:bg-medBlue text-medBlue hover:text-white border border-medBlue/30 hover:border-medBlue font-semibold text-sm sm:text-base shadow-xs hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-medBlue"
+              >
+                <span>View Services</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Subtle Key Facts Strip -->
+            <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-ink-muted">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medBlue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                TSMC Registered Physician
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medBlue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Mon–Sat Consultations
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medBlue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+                English, Telugu &amp; Hindi
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero Right Column: Professional Doctor Portrait Placeholder Frame -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm sm:max-w-md">
+
+              <!-- Decorative Soft Blue Offset Accent -->
+              <div class="absolute -inset-2 sm:-inset-3 rounded-[22px] bg-gradient-to-tr from-medBlue/10 via-white/60 to-medTeal/10 blur-xs -z-10" aria-hidden="true"></div>
+
+              <!-- Portrait Placeholder Card (border-radius: 16px, crisp white framing) -->
+              <div class="relative rounded-card bg-white p-2.5 shadow-card border border-white overflow-hidden">
+                <div class="relative aspect-[4/4.6] w-full rounded-[12px] bg-gradient-to-b from-[#E6F1FE] via-[#EEF6FF] to-[#DFECFA] overflow-hidden flex flex-col items-center justify-end">
+
+                  <!-- Subtle Background Architectural Soft Circles -->
+                  <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-white/60" aria-hidden="true"></div>
+                  <div class="absolute top-16 -left-10 w-32 h-32 rounded-full bg-medBlue/5" aria-hidden="true"></div>
+
+                  <!-- Top-Right Subtle Portrait Slot Indicator -->
+                  <div class="absolute top-3.5 right-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs border border-slate-200/70 text-[11px] font-medium text-ink-muted">
+                    <svg class="w-3.5 h-3.5 text-medBlue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="3" />
+                      <circle cx="8.5" cy="8.5" r="1.5" />
+                      <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                    <span>Doctor Portrait Placeholder</span>
+                  </div>
+
+                  <!-- Clean Minimalist Medical Blue/White Editorial Physician Silhouette -->
+                  <svg class="w-[86%] h-auto relative z-10 select-none" viewBox="0 0 360 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Professional portrait placeholder silhouette for Doctor">
+                    <!-- Soft Studio Halo -->
+                    <circle cx="180" cy="146" r="98" fill="#FFFFFF" fill-opacity="0.72" />
+                    <circle cx="180" cy="146" r="76" fill="#EBF4FF" fill-opacity="0.75" />
+
+                    <!-- Clean Minimal Physician Head & Neck Silhouette -->
+                    <circle cx="180" cy="134" r="46" fill="#BFDBFE" />
+                    <path d="M162 175H198V218C198 228 190 236 180 236C170 236 162 228 162 218V175Z" fill="#93C5FD" />
+
+                    <!-- Minimal Subtle Medical Blue Inner Collar -->
+                    <path d="M138 222L180 264L222 222L242 238V400H118V238L138 222Z" fill="#0D9488" />
+                    <path d="M148 225L180 264L212 225L180 248L148 225Z" fill="#0F766E" />
+
+                    <!-- Crisp White Clinical Coat -->
+                    <path d="M62 400L76 286C81 250 107 224 142 217L180 302L218 217C253 224 279 250 284 286L298 400H62Z" fill="#FFFFFF" />
+                    <!-- Coat Lapels & Center Seam -->
+                    <path d="M142 217L120 256L139 266L129 282L180 320V302L142 217Z" fill="#EFF6FF" />
+                    <path d="M218 217L240 256L221 266L231 282L180 320V302L218 217Z" fill="#EFF6FF" />
+                    <line x1="180" y1="302" x2="180" y2="400" stroke="#CBD5E1" stroke-width="2" />
+
+                    <!-- Coat Pocket & Minimal Cross Badge -->
+                    <rect x="210" y="314" width="44" height="26" rx="6" fill="#EBF4FF" stroke="#BFDBFE" stroke-width="1.5" />
+                    <path d="M232 321V333" stroke="#1D63DC" stroke-width="2.2" stroke-linecap="round" />
+                    <path d="M226 327H238" stroke="#1D63DC" stroke-width="2.2" stroke-linecap="round" />
+
+                    <!-- Stethoscope Draped Around Coat Collar -->
+                    <path d="M143 216C132 238 128 274 134 306C138 326 150 338 158 342" stroke="#1D63DC" stroke-width="5.5" stroke-linecap="round" />
+                    <path d="M217 216C228 238 232 268 228 294C225 312 216 322 208 326" stroke="#1D63DC" stroke-width="5.5" stroke-linecap="round" />
+                    <!-- Stethoscope Chestpiece -->
+                    <circle cx="160" cy="346" r="12" fill="#FFFFFF" stroke="#1D63DC" stroke-width="4" />
+                    <circle cx="160" cy="346" r="4.5" fill="#0D9488" />
+                    <!-- Stethoscope Earpiece Tip -->
+                    <circle cx="204" cy="328" r="5" fill="#1E293B" />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Floating Minimal Verification Badge -->
+              <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 sm:right-6 bg-white rounded-card px-4 py-3.5 shadow-floating border border-slate-100 flex items-center gap-3.5">
+                <div class="w-10 h-10 shrink-0 rounded-full bg-medTeal-soft text-medTeal flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="font-heading font-bold text-sm text-ink-heading truncate">
+                    12+ Years Clinical Practice
+                  </p>
+                  <p class="text-xs font-medium text-medTeal flex items-center gap-1.5">
+                    <span>TSMC Verified</span>
+                    <span class="text-slate-300">&bull;</span>
+                    <span class="text-ink-muted">Banjara Hills, Hyderabad</span>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT SECTION ==================== -->
+    <section id="about" class="scroll-mt-24 py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-8">
+          <p class="text-xs font-semibold uppercase tracking-widest text-medBlue mb-2">About</p>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ink-heading tracking-tight">
+            Patient-Centered, Evidence-Based Care
+          </h2>
+        </div>
+
+        <!-- Clean White Rounded About Card -->
+        <div class="bg-white rounded-card shadow-card border border-slate-100/90 p-6 sm:p-8 lg:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+            <!-- Biography Column -->
+            <div class="lg:col-span-8 space-y-4 text-ink-body leading-relaxed text-[15px] sm:text-base">
+              <p>
+                Doctor is an experienced General Physician and Internal Medicine Specialist with over 12 years of dedicated clinical practice in Hyderabad. Trained at leading medical institutions in Telangana, Doctor brings thorough diagnostic expertise together with current, evidence-based medical standards.
+              </p>
+              <p>
+                The practice is guided by a clear clinical philosophy: listening carefully to each patient, explaining diagnoses and treatment options in plain language, and focusing on sustainable preventive care. From managing acute fevers and seasonal illnesses to long-term care for diabetes, hypertension, and lifestyle conditions, every consultation is structured around accuracy, continuity, and patient well-being.
+              </p>
+            </div>
+
+            <!-- Quick-Glance Practice Highlights Column -->
+            <div class="lg:col-span-4 bg-pageBg rounded-card p-5 sm:p-6 border border-medBlue-border/70 space-y-4">
+              <h3 class="font-heading font-bold text-sm uppercase tracking-wider text-ink-heading">
+                Practice Overview
+              </h3>
+
+              <ul class="space-y-3.5 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="w-8 h-8 rounded-full bg-white text-medBlue flex items-center justify-center shrink-0 shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="7" width="20" height="14" rx="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="font-semibold text-ink-heading">Clinical Experience</p>
+                    <p class="text-ink-body text-xs sm:text-sm">12+ Years in General &amp; Internal Medicine</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <span class="w-8 h-8 rounded-full bg-white text-medBlue flex items-center justify-center shrink-0 shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="font-semibold text-ink-heading">Languages Spoken</p>
+                    <p class="text-ink-body text-xs sm:text-sm">English, Telugu, Hindi</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <span class="w-8 h-8 rounded-full bg-white text-medBlue flex items-center justify-center shrink-0 shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="font-semibold text-ink-heading">Practice Location</p>
+                    <p class="text-ink-body text-xs sm:text-sm">Banjara Hills, Hyderabad</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. MEDICAL SERVICES SECTION ==================== -->
+    <section id="services" class="scroll-mt-24 py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-medBlue mb-2">Clinical Focus</p>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ink-heading tracking-tight">
+            Medical Services
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink-body">
+            Comprehensive outpatient diagnosis, chronic disease management, and preventive adult care.
+          </p>
+        </div>
+
+        <!-- 3-Column Responsive Grid of 6 Crisp White Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Service 1: Preventive Health & Checkups -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Clipboard Check Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                <path d="m9 14 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Preventive Health &amp; Checkups
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Comprehensive annual health assessments, lab report interpretation, adult vaccinations, and early risk screening.
+            </p>
+          </article>
+
+          <!-- Service 2: Chronic Disease Management -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Stethoscope Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                <circle cx="20" cy="10" r="2" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Chronic Disease Management
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Structured, ongoing clinical follow-up and medication review for multi-system adult medical conditions.
+            </p>
+          </article>
+
+          <!-- Service 3: Diabetes & Endocrine Care -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Droplet / Glucose Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                <path d="M12 12v4" />
+                <path d="M10 14h4" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Diabetes &amp; Endocrine Care
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Evidence-based glycemic management, thyroid evaluation, and metabolic care tailored to daily routines.
+            </p>
+          </article>
+
+          <!-- Service 4: Hypertension & Heart Health -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Heart Pulse Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                <path d="M3.22 12H9.5l1.5-2.5 2 5 1.5-2.5h5.27" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Hypertension &amp; Heart Health
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Long-term blood pressure control, cholesterol management, and proactive cardiovascular risk reduction.
+            </p>
+          </article>
+
+          <!-- Service 5: Acute Illness & Fever Care -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Thermometer Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Acute Illness &amp; Fever Care
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Prompt clinical diagnosis and treatment for viral fevers, respiratory infections, allergies, and seasonal illnesses.
+            </p>
+          </article>
+
+          <!-- Service 6: Lifestyle & Geriatric Medicine -->
+          <article class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover flex flex-col">
+            <div class="w-12 h-12 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center mb-5">
+              <!-- Activity / Vitality Icon -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-ink-heading mb-2">
+              Lifestyle &amp; Geriatric Medicine
+            </h3>
+            <p class="text-sm text-ink-body leading-relaxed">
+              Compassionate senior health monitoring, nutritional counseling, and sustainable guidance for long-term vitality.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. QUALIFICATIONS & CREDENTIALS SECTION ==================== -->
+    <section id="credentials" class="scroll-mt-24 py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-medBlue mb-2">Verified Background</p>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ink-heading tracking-tight">
+            Qualifications &amp; Credentials
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink-body">
+            Academic training, Telangana State Medical Council registration, Hyderabad hospital affiliations, and consultation languages.
+          </p>
+        </div>
+
+        <!-- 2x2 Scannable Credentials Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Card 1: Education -->
+          <div class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-cardHover">
+            <div class="flex items-center gap-3.5 mb-5">
+              <div class="w-11 h-11 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-ink-heading">Education</h3>
+            </div>
+
+            <ul class="space-y-4">
+              <li class="relative pl-4 border-l-2 border-medBlue-border">
+                <p class="font-semibold text-ink-heading text-sm sm:text-base">MD in General Medicine</p>
+                <p class="text-xs sm:text-sm text-ink-body">Nizam's Institute of Medical Sciences, Hyderabad</p>
+              </li>
+              <li class="relative pl-4 border-l-2 border-medBlue-border">
+                <p class="font-semibold text-ink-heading text-sm sm:text-base">MBBS</p>
+                <p class="text-xs sm:text-sm text-ink-body">Osmania Medical College, Hyderabad</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Medical Registration -->
+          <div class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-cardHover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-ink-heading">Medical Registration</h3>
+              </div>
+
+              <div class="bg-pageBg rounded-xl p-4 border border-medBlue-border/70 space-y-1.5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-medBlue">
+                  Telangana State Medical Council
+                </p>
+                <p class="font-heading font-bold text-ink-heading text-base sm:text-lg tracking-tight">
+                  TSMC Registered
+                </p>
+                <p class="text-xs sm:text-sm text-ink-body">
+                  Licensed Medical Practitioner &bull; Active Clinical Standing in Telangana, India.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs sm:text-sm text-medTeal font-medium">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>Verified Medical Practice in Hyderabad</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Hospital Affiliations in Hyderabad -->
+          <div class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-cardHover">
+            <div class="flex items-center gap-3.5 mb-5">
+              <div class="w-11 h-11 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18" />
+                  <path d="M5 21V7l8-4v18" />
+                  <path d="M19 21V11l-6-4" />
+                  <path d="M9 9v.01" />
+                  <path d="M9 12v.01" />
+                  <path d="M9 15v.01" />
+                  <path d="M9 18v.01" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-ink-heading">Hospital Affiliations</h3>
+            </div>
+
+            <ul class="space-y-3.5">
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2 h-2 rounded-full bg-medBlue shrink-0"></span>
+                <div>
+                  <p class="font-semibold text-ink-heading text-sm sm:text-base">Banjara Hills, Hyderabad</p>
+                  <p class="text-xs sm:text-sm text-ink-body">Consulting Physician &ndash; General &amp; Internal Medicine</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2 h-2 rounded-full bg-medBlue shrink-0"></span>
+                <div>
+                  <p class="font-semibold text-ink-heading text-sm sm:text-base">Jubilee Hills, Hyderabad</p>
+                  <p class="text-xs sm:text-sm text-ink-body">Visiting Consulting Physician &ndash; Internal Medicine</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Languages Spoken -->
+          <div class="bg-white rounded-card p-6 sm:p-7 shadow-card border border-slate-100/90 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-cardHover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-11 h-11 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="2" y1="12" x2="22" y2="12" />
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-ink-heading">Languages Spoken</h3>
+              </div>
+
+              <p class="text-sm text-ink-body leading-relaxed mb-5">
+                Consultations are conducted comfortably in the language most natural to you and your family members.
+              </p>
+
+              <div class="flex flex-wrap gap-2.5">
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-medBlue-soft text-medBlue font-semibold text-sm border border-medBlue-border/70">
+                  English
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-medBlue-soft text-medBlue font-semibold text-sm border border-medBlue-border/70">
+                  Telugu <span class="text-xs font-normal opacity-80">(తెలుగు)</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-medBlue-soft text-medBlue font-semibold text-sm border border-medBlue-border/70">
+                  Hindi <span class="text-xs font-normal opacity-80">(हिन्दी)</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CLINIC LOCATION & VISITING HOURS ==================== -->
+    <section id="contact" class="scroll-mt-24 py-12 sm:py-16 pb-20 sm:pb-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-medBlue mb-2">Visit the Clinic</p>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ink-heading tracking-tight">
+            Clinic Location &amp; Visiting Hours
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink-body">
+            Conveniently located in Banjara Hills, Hyderabad. Please call the clinic desk directly during consultation hours for inquiries.
+          </p>
+        </div>
+
+        <!-- 2-Column Crisp White Rounded Card -->
+        <div class="bg-white rounded-card shadow-card border border-slate-100/90 overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+
+            <!-- Left Column: Clinic Details, Timings & Direct CTAs -->
+            <div class="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-7">
+              <div class="space-y-6">
+                <!-- Clinic Name -->
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-medTeal-soft text-medTeal text-xs font-semibold mb-2.5">
+                    Outpatient Consultation Clinic
+                  </span>
+                  <h3 class="font-heading font-bold text-xl sm:text-2xl text-ink-heading">
+                    Doctor's Clinic
+                  </h3>
+                </div>
+
+                <!-- Details List -->
+                <div class="space-y-5 text-sm sm:text-[15px]">
+
+                  <!-- Address -->
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="font-semibold text-ink-heading">Clinic Address</p>
+                      <p class="text-ink-body leading-relaxed mt-0.5">
+                        Road No. 12, Banjara Hills,<br />
+                        Hyderabad, Telangana 500034
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Consultation Timings -->
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" />
+                        <polyline points="12 6 12 12 16 14" />
+                      </svg>
+                    </div>
+                    <div class="w-full">
+                      <p class="font-semibold text-ink-heading">Consultation Timings</p>
+                      <div class="mt-1.5 space-y-1.5 text-ink-body">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5">
+                          <span class="font-medium text-slate-700">Monday – Saturday</span>
+                          <span class="text-xs sm:text-sm">Morning: 9:30 AM – 1:30 PM</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5">
+                          <span class="hidden sm:inline text-transparent select-none">Monday – Saturday</span>
+                          <span class="text-xs sm:text-sm">Evening: 5:30 PM – 8:30 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-1 border-t border-slate-100">
+                          <span class="font-medium text-slate-700">Sunday</span>
+                          <span class="text-xs sm:text-sm font-medium text-slate-500">Closed</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Phone & Email -->
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-full bg-medBlue-soft text-medBlue flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </div>
+                    <div class="space-y-1.5 min-w-0">
+                      <p class="font-semibold text-ink-heading">Phone &amp; Email</p>
+                      <div class="flex flex-wrap items-center gap-2">
+                        <a href="tel:+914023354820" class="font-semibold text-medBlue hover:text-medBlue-dark underline-offset-4 hover:underline transition-colors">
+                          +91 40 2335 4820
+                        </a>
+                        <button
+                          type="button"
+                          id="copy-phone-btn"
+                          data-copy-text="+91 40 2335 4820"
+                          class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 hover:bg-medBlue-soft text-ink-muted hover:text-medBlue text-xs font-medium transition-colors"
+                          aria-label="Copy clinic phone number"
+                        >
+                          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                          </svg>
+                          <span>Copy</span>
+                        </button>
+                      </div>
+                      <p class="truncate">
+                        <a href="mailto:contact@doctorclinic-hyd.in" class="text-ink-body hover:text-medBlue underline-offset-4 hover:underline transition-colors break-all">
+                          contact@doctorclinic-hyd.in
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Two Clear Teal Contact CTAs -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <a
+                  href="tel:+914023354820"
+                  class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-medTeal hover:bg-medTeal-dark text-white font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-medTeal"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>Call Clinic</span>
+                </a>
+
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Road+No.+12,+Banjara+Hills,+Hyderabad,+Telangana+500034"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-medTeal hover:bg-medTeal-dark text-white font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-medTeal"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Get Directions</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Stylized Minimal Vector Street Map of Banjara Hills, Hyderabad -->
+            <div class="lg:col-span-6 p-4 sm:p-6 lg:p-7 bg-slate-50/70 border-t lg:border-t-0 lg:border-l border-slate-100 flex">
+              <div class="relative w-full min-h-[340px] sm:min-h-[400px] lg:min-h-full rounded-card overflow-hidden border border-medBlue-border/80 bg-[#EAF2FB] flex items-center justify-center">
+
+                <!-- Minimalist Vector Street Map of Banjara Hills (Road No. 12 & KBR Park) -->
+                <svg class="w-full h-full object-cover absolute inset-0" viewBox="0 0 560 440" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized map of Road No. 12, Banjara Hills, Hyderabad showing Doctor's Clinic near KBR National Park">
+                  <!-- Map Base Surface -->
+                  <rect width="560" height="440" fill="#EDF4FC" />
+
+                  <!-- Urban Land Blocks -->
+                  <rect x="24" y="24" width="130" height="90" rx="12" fill="#E3EEF9" />
+                  <rect x="330" y="28" width="200" height="104" rx="14" fill="#E3EEF9" />
+                  <rect x="44" y="280" width="150" height="125" rx="14" fill="#E3EEF9" />
+                  <rect x="355" y="275" width="175" height="130" rx="14" fill="#E3EEF9" />
+
+                  <!-- KBR National Park Landmark (Soft Sage Green Area) -->
+                  <path d="M22 135C22 122 33 112 46 112H154C168 112 180 124 180 138V232C180 245 169 256 156 256H44C32 256 22 246 22 234V135Z" fill="#D5EFE6" stroke="#B7E4D4" stroke-width="1.5" />
+                  <!-- Subtle Park Foliage Dots -->
+                  <circle cx="64" cy="154" r="14" fill="#BFE7D8" />
+                  <circle cx="96" cy="146" r="10" fill="#BFE7D8" />
+                  <circle cx="136" cy="212" r="16" fill="#BFE7D8" />
+                  <text x="101" y="188" text-anchor="middle" fill="#0F766E" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="0.03em">KBR NATIONAL PARK</text>
+                  <text x="101" y="203" text-anchor="middle" fill="#0D9488" font-family="Inter, sans-serif" font-size="9.5" font-weight="500">Banjara Hills Landmark</text>
+
+                  <!-- Secondary Neighborhood Streets -->
+                  <path d="M0 78H560" stroke="#FFFFFF" stroke-width="7" />
+                  <path d="M210 0V440" stroke="#FFFFFF" stroke-width="8" />
+                  <path d="M435 0V440" stroke="#FFFFFF" stroke-width="7" />
+                  <path d="M180 335H560" stroke="#FFFFFF" stroke-width="7" />
+
+                  <!-- Road No. 1 (Main Arterial Diagonal) -->
+                  <path d="M350 -10L290 450" stroke="#FFFFFF" stroke-width="13" />
+                  <path d="M350 -10L290 450" stroke="#D5E5F8" stroke-width="1.5" stroke-dasharray="6 6" />
+
+                  <!-- Road No. 12 (Highlighted Primary Clinic Corridor) -->
+                  <path d="M-10 264C125 258 245 234 375 210C448 196 510 188 570 186" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" />
+                  <path d="M-10 264C125 258 245 234 375 210C448 196 510 188 570 186" stroke="#1D63DC" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round" />
+
+                  <!-- Road Labels -->
+                  <g transform="translate(362, 198) rotate(-9)">
+                    <rect x="-4" y="-12" width="84" height="17" rx="6" fill="#FFFFFF" fill-opacity="0.92" />
+                    <text x="38" y="0" text-anchor="middle" fill="#1D63DC" font-family="Inter, sans-serif" font-size="10" font-weight="700">ROAD NO. 12</text>
+                  </g>
+
+                  <g transform="translate(306, 98) rotate(8)">
+                    <rect x="-4" y="-12" width="76" height="16" rx="5" fill="#FFFFFF" fill-opacity="0.88" />
+                    <text x="34" y="-1" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">ROAD NO. 1</text>
+                  </g>
+
+                  <text x="450" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="0.06em">BANJARA HILLS</text>
+                  <text x="450" y="338" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9.5" font-weight="500">HYDERABAD 500034</text>
+
+                  <!-- Custom Clinic Location Pin on Road No. 12 -->
+                  <g transform="translate(310, 222)">
+                    <!-- Soft Radar Halo -->
+                    <circle cx="0" cy="0" r="32" fill="#0D9488" fill-opacity="0.14" />
+                    <circle cx="0" cy="0" r="18" fill="#1D63DC" fill-opacity="0.18" />
+
+                    <!-- Pin Drop Shadow -->
+                    <ellipse cx="0" cy="3" rx="10" ry="4" fill="#0F172A" fill-opacity="0.18" />
+
+                    <!-- Pin Shape -->
+                    <path d="M0 -42C-12.15 -42 -22 -32.15 -22 -20C-22 -5.5 0 2 0 2C0 2 22 -5.5 22 -20C22 -32.15 12.15 -42 0 -42Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="3" />
+                    <!-- Inner Medical Cross Inside Pin -->
+                    <path d="M0 -27V-13" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                    <path d="M-7 -20H7" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Clinic Pin Callout Pill -->
+                  <g transform="translate(222, 134)">
+                    <rect x="0" y="0" width="176" height="40" rx="12" fill="#FFFFFF" stroke="#D6E6FC" stroke-width="1.5" />
+                    <circle cx="18" cy="20" r="5" fill="#0D9488" />
+                    <text x="31" y="18" fill="#0F172A" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700">Doctor's Clinic</text>
+                    <text x="31" y="31" fill="#475569" font-family="Inter, sans-serif" font-size="9.5" font-weight="500">Road No. 12, Banjara Hills</text>
+                  </g>
+                </svg>
+
+                <!-- Top-Left Map Context Pill -->
+                <div class="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-xs shadow-xs border border-slate-200/80 text-xs font-semibold text-ink-heading flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-medTeal"></span>
+                  <span>Banjara Hills, Hyderabad</span>
+                </div>
+
+                <!-- Overlaid Bottom "Open in Google Maps" Action Button -->
+                <div class="absolute bottom-4 inset-x-4 flex justify-center">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Road+No.+12,+Banjara+Hills,+Hyderabad,+Telangana+500034"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-medTeal text-ink-heading hover:text-white border border-slate-200 hover:border-medTeal shadow-floating text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-medTeal"
+                  >
+                    <svg class="w-4 h-4 text-medTeal group-hover:text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                    <span>Open in Google Maps</span>
+                  </a>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 6. MINIMAL FOOTER ==================== -->
+  <footer class="bg-white border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8 pb-8 border-b border-slate-100">
+
+        <!-- Footer Logo & Clinic Address -->
+        <div class="space-y-3 max-w-sm">
+          <a href="#top" class="inline-flex items-center gap-2.5 group">
+            <div class="w-9 h-9 rounded-xl bg-medBlue-soft border border-medBlue-border flex items-center justify-center text-medBlue">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v16" />
+                <path d="M4 12h16" />
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke-opacity="0.35" />
+              </svg>
+            </div>
+            <span class="font-heading font-bold text-ink-heading text-base group-hover:text-medBlue transition-colors">
+              Doctor
+            </span>
+          </a>
+          <p class="text-xs sm:text-sm text-ink-muted leading-relaxed">
+            Doctor's Clinic &bull; Road No. 12, Banjara Hills, Hyderabad, Telangana 500034
+          </p>
+        </div>
+
+        <!-- Quick Anchor Links -->
+        <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-ink-body" aria-label="Footer Navigation">
+          <a href="#about" class="hover:text-medBlue transition-colors">About</a>
+          <a href="#services" class="hover:text-medBlue transition-colors">Services</a>
+          <a href="#credentials" class="hover:text-medBlue transition-colors">Credentials</a>
+          <a href="#contact" class="hover:text-medBlue transition-colors">Contact</a>
+        </nav>
+
+      </div>
+
+      <!-- Copyright & Informational Disclaimer -->
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-ink-muted">
+        <p>&copy; 2026 Doctor Medical Practice, Hyderabad. All rights reserved.</p>
+        <p>TSMC Registered &bull; Informational Purposes Only</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Copy Confirmation Toast (Replaces browser alert) -->
+  <div
+    id="toast-message"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-ink-heading text-white text-xs sm:text-sm font-medium shadow-floating opacity-0 pointer-events-none translate-y-2 transition-all duration-300 flex items-center gap-2"
+  >
+    <svg class="w-4 h-4 text-medTeal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toast-text">Clinic phone number copied</span>
+  </div>
+
+  <!-- ==================== INTERACTIVE SCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /**
+       * Initialize Mobile Navigation Drawer
+       * Handles opening, closing, overlay click, anchor navigation, and Escape key.
+       */
+      function initMobileDrawer() {
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const drawer = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('mobile-drawer-overlay');
+        const iconHamburger = document.getElementById('icon-hamburger');
+        const iconClose = document.getElementById('icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        if (!menuBtn || !drawer || !overlay) return;
+
+        let isOpen = false;
+
+        function setDrawerState(open) {
+          isOpen = open;
+          menuBtn.setAttribute('aria-expanded', String(open));
+          menuBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+          drawer.setAttribute('aria-hidden', String(!open));
+          overlay.setAttribute('aria-hidden', String(!open));
+
+          if (open) {
+            drawer.classList.remove('translate-x-full');
+            drawer.classList.add('translate-x-0');
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+            overlay.classList.add('opacity-100', 'pointer-events-auto');
+            iconHamburger.classList.add('hidden');
+            iconClose.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+          } else {
+            drawer.classList.add('translate-x-full');
+            drawer.classList.remove('translate-x-0');
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            overlay.classList.remove('opacity-100', 'pointer-events-auto');
+            iconHamburger.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+          }
+        }
+
+        menuBtn.addEventListener('click', function () {
+          setDrawerState(!isOpen);
+        });
+
+        overlay.addEventListener('click', function () {
+          setDrawerState(false);
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            setDrawerState(false);
+          });
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && isOpen) {
+            setDrawerState(false);
+          }
+        });
+      }
+
+      /**
+       * Initialize Active Navbar Link Highlighting on Scroll
+       * Uses IntersectionObserver to track visible page sections smoothly.
+       */
+      function initActiveNavObserver() {
+        const sectionIds = ['about', 'services', 'credentials', 'contact'];
+        const sections = sectionIds
+          .map(function (id) { return document.getElementById(id); })
+          .filter(Boolean);
+
+        const desktopLinks = document.querySelectorAll('[data-nav-link]');
+        const mobileLinks = document.querySelectorAll('[data-mobile-link]');
+
+        if (!sections.length || !('IntersectionObserver' in window)) return;
+
+        function setActiveLink(activeId) {
+          desktopLinks.forEach(function (link) {
+            const isMatch = link.getAttribute('data-nav-link') === activeId;
+            if (isMatch) {
+              link.classList.add('text-medBlue', 'bg-medBlue-soft', 'font-semibold');
+              link.classList.remove('text-ink-body');
+            } else {
+              link.classList.remove('text-medBlue', 'bg-medBlue-soft', 'font-semibold');
+              link.classList.add('text-ink-body');
+            }
+          });
+
+          mobileLinks.forEach(function (link) {
+            const isMatch = link.getAttribute('data-mobile-link') === activeId;
+            if (isMatch) {
+              link.classList.add('text-medBlue', 'bg-medBlue-soft', 'font-semibold');
+              link.classList.remove('text-ink-heading');
+            } else {
+              link.classList.remove('text-medBlue', 'bg-medBlue-soft', 'font-semibold');
+              link.classList.add('text-ink-heading');
+            }
+          });
+        }
+
+        const observerOptions = {
+          root: null,
+          rootMargin: '-25% 0px -55% 0px',
+          threshold: 0.05,
+        };
+
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              setActiveLink(entry.target.id);
+            }
+          });
+        }, observerOptions);
+
+        sections.forEach(function (section) {
+          observer.observe(section);
+        });
+
+        // Clear active state cleanly when scrolled back to the Hero top
+        window.addEventListener('scroll', function () {
+          if (window.scrollY < 180) {
+            setActiveLink('');
+          }
+        }, { passive: true });
+      }
+
+      /**
+       * Initialize Copy-to-Clipboard Utility for Clinic Phone Number
+       * Uses execCommand('copy') for reliable iFrame compatibility and shows a subtle toast.
+       */
+      function initCopyUtility() {
+        const copyBtn = document.getElementById('copy-phone-btn');
+        const toast = document.getElementById('toast-message');
+        const toastText = document.getElementById('toast-text');
+        let toastTimer = null;
+
+        if (!copyBtn || !toast || !toastText) return;
+
+        function showToast(message) {
+          toastText.textContent = message;
+          toast.classList.remove('opacity-0', 'translate-y-2');
+          toast.classList.add('opacity-100', 'translate-y-0');
+
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.classList.add('opacity-0', 'translate-y-2');
+            toast.classList.remove('opacity-100', 'translate-y-0');
+          }, 2600);
+        }
+
+        copyBtn.addEventListener('click', function () {
+          const textToCopy = copyBtn.getAttribute('data-copy-text') || '+91 40 2335 4820';
+
+          try {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            const succeeded = document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            if (succeeded) {
+              showToast('Phone number copied: ' + textToCopy);
+            } else {
+              showToast('Clinic Phone: ' + textToCopy);
+            }
+          } catch (err) {
+            showToast('Clinic Phone: ' + textToCopy);
+          }
+        });
+      }
+
+      // Initialize all interactive modules once DOM is ready
+      document.addEventListener('DOMContentLoaded', function () {
+        try {
+          initMobileDrawer();
+          initActiveNavObserver();
+          initCopyUtility();
+        } catch (error) {
+          console.error('Initialization error:', error);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
